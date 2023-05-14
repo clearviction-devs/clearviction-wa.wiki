@@ -2,6 +2,20 @@ The following is a list of the various tools, libraries, and frameworks that we 
 
 ## Next.js
 
+
+```bash
+ npm run build
+```
+
+The underlying command, `next build` generates an optimized version of your application for production. This standard output includes:
+
+- HTML files for pages using getStaticProps or Automatic Static Optimization
+- CSS files for global styles or for individually scoped styles
+- JavaScript for pre-rendering dynamic content from the Next.js server
+- JavaScript for interactivity on the client-side through React
+
+This output is generated inside the `.next` folder.
+
 ## MUI
 
 ## Formspree
