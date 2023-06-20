@@ -13,6 +13,6 @@ We are a civic-tech open source project and part of the [Democracy Lab](https://
 
 ## Our Mission
 
-To benefit individuals with criminal convictions and decrease lifelong “collateral consequences.” We have identified the first product we hope to ship to the KCBA to help automate the process for record clearance (a pain point and manual process for lawyers): a conviction eligibility calculator.
+Our mission is to benefit individuals with criminal convictions in Washington and decrease life-long collateral consequences. To support this mission, we first focused on creating a Conviction Eligibility Calculator to help people determine if they are eligible to vacate their conviction.
 
 We look forward to collaborating with you.
