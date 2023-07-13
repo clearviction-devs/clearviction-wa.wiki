@@ -2,6 +2,42 @@ The following is a list of the various tools, libraries, and frameworks that we 
 
 # Next.js
 
+## Project structure
+
+**Next.js**  |  
+-- | --
+`next.config.js` | Configuration file for Next.js
+`middleware.ts` | Next.js request middleware
+`.env` | Environment variables
+`.env.example` | Example environment variables
+`.next-env.d.ts` | TypeScript declaration file for Next.js
+**Ecosystem** |  
+`package.json` | Project dependencies and scripts
+`.gitignore` | Git files and folders to ignore
+`tsconfig.json` | Configuration file for TypeScript
+`.eslintrc.json` | Configuration file for ESLint
+
+Top level folders  |  
+-- | --
+`app` | App Router
+`pages` | Pages Router
+`public` | Static assets to be served
+`src` | Optional application source folder
+
+Nested Routes  |  
+-- | --
+`folder` | Route segment
+`folder/folder` | Nested route segment
+
+Dynamic Routes  |  
+-- | --
+`[folder]` | Dynamic route segment
+`[...folder] `| Catch-all segments
+`[[...folder]]` | Optional catch-all segments
+
+
+
+### Build
 
 ```bash
  npm run build
@@ -15,6 +51,12 @@ The underlying command, `next build` generates an optimized version of your appl
 - JavaScript for interactivity on the client-side through React
 
 This output is generated inside the `.next` folder.
+
+### Links
+
+- [Docs](https://nextjs.org/docs)
+- [Code elimination simulator](https://next-code-elimination.vercel.app/)
+- [Next + Sanity example](https://github.com/vercel/next.js/tree/canary/examples/cms-sanity)
 
 # MUI
 
