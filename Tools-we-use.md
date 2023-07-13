@@ -213,8 +213,6 @@ For static metadata files, such as robots.txt, favicon.ico, etc, you should use 
 
 # MUI
 
-# Emotion
-
 # Cypress
 
 For testing, follow Cypress documentation and [best practices](https://docs.cypress.io/guides/references/best-practices) guidelines. Task related to testing will provide information on e2e user stories that can be followed to write test cases. 
