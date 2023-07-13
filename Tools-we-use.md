@@ -213,7 +213,7 @@ For static metadata files, such as robots.txt, favicon.ico, etc, you should use 
 
 # MUI
 
-# Formspree
+# Emotion
 
 # Cypress
 
