@@ -132,24 +132,66 @@ There are two types of revalidation in Next.js:
 
 > Learn more about how we use ISR with Next & Sanity [in this training video](https://www.youtube.com/watch?v=1xqNwxjqOpM) 🎥
 
-<!---
+## Optimizing
 
-## Build
+### `<Image>` Component
 
-```bash
- npm run build
+The Next.js `Image` component extends the HTML <img> element with features for automatic image optimization:
+
+- **Size Optimization:** Automatically serve correctly sized images for each device, using modern image formats like WebP and AVIF.
+- **Visual Stability:** Prevent layout shift automatically when images are loading.
+- **Faster Page Loads:** Images are only loaded when they enter the viewport using native browser lazy loading, with optional blur-up placeholders.
+- **Asset Flexibility:** On-demand image resizing, even for images stored on remote servers
+
+#### Usage
+
+```typescript
+app/page.js
+
+import Image from 'next/image'
+import profilePic from './me.png'
+ 
+export default function Page() {
+  return (
+    <Image
+      src={profilePic}
+      alt="Picture of the author"
+      // width={500} automatically provided
+      // height={500} automatically provided
+      // blurDataURL="data:..." automatically provided
+      // placeholder="blur" // Optional blur-up while loading
+    />
+  )
+}
 ```
 
-The underlying command, `next build` generates an optimized version of your application for production. This standard output includes:
+### Image Sizing
 
-- HTML files for pages using getStaticProps or Automatic Static Optimization
-- CSS files for global styles or for individually scoped styles
-- JavaScript for pre-rendering dynamic content from the Next.js server
-- JavaScript for interactivity on the client-side through React
+One of the ways that images most commonly hurt performance is through layout shift, where the image pushes other elements around on the page as it loads in. This performance problem is so annoying to users that it has its own Core Web Vital, called [Cumulative Layout Shift](https://web.dev/cls/). The way to avoid image-based layout shifts is to [always size your images](https://web.dev/optimize-cls/#images-without-dimensions). This allows the browser to reserve precisely enough space for the image before it loads.
 
-This output is generated inside the `.next` folder.
+Because `next/image` is designed to guarantee good performance results, it cannot be used in a way that will contribute to layout shift, and must be sized in one of three ways:
 
---->
+- **Automatically,** using a static import
+- **Explicitly,** by including a width and height property
+- **Implicitly,** by using fill which causes the image to expand to fill its parent element.
+
+### Static assets
+
+Next.js can serve static files, like images, under a folder called `public` in the root directory. Files inside `public` can then be referenced by your code starting from the base URL `(/)`.
+
+For example, if you add `me.png` inside `public`, the following code will access the image:
+
+```typescript
+Avatar.js
+
+import Image from 'next/image'
+ 
+export function Avatar() {
+  return <Image src="/me.png" alt="me" width="64" height="64" />
+}
+```
+
+For static metadata files, such as robots.txt, favicon.ico, etc, you should use [special metadata files](https://nextjs.org/docs/app/api-reference/file-conventions/metadata) inside the app folder.
 
 ## Links
 
