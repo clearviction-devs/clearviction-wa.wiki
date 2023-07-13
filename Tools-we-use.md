@@ -1,6 +1,6 @@
 The following is a list of the various tools, libraries, and frameworks that we use in the development of Clearviction. This list may not be entirely exhaustive, though we welcome any contributions to further documentation.
 
-## Next.js
+# Next.js
 
 
 ```bash
@@ -16,11 +16,11 @@ The underlying command, `next build` generates an optimized version of your appl
 
 This output is generated inside the `.next` folder.
 
-## MUI
+# MUI
 
-## Formspree
+# Formspree
 
-## Cypress
+# Cypress
 
 For testing, follow Cypress documentation and [best practices](https://docs.cypress.io/guides/references/best-practices) guidelines. Task related to testing will provide information on e2e user stories that can be followed to write test cases. 
 
