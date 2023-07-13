@@ -4,7 +4,7 @@ The following is a list of the various tools, libraries, and frameworks that we 
 
 ## Project structure
 
-**Next.js**  |  
+**Next.js** |.   
 -- | --
 `next.config.js` | Configuration file for Next.js
 `middleware.ts` | Next.js request middleware
@@ -35,7 +35,11 @@ Dynamic Routes  |  
 `[...folder] `| Catch-all segments
 `[[...folder]]` | Optional catch-all segments
 
+### Routes
 
+Next.js uses a file-system based router where folders are used to define routes.
+
+Each folder represents a [route segment](https://nextjs.org/docs/app/building-your-application/routing#route-segments) that maps to a URL segment. To create a [nested route](https://nextjs.org/docs/app/building-your-application/routing#nested-routes), you can nest folders inside each other.
 
 ### Build
 
