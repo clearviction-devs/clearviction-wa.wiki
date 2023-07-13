@@ -205,7 +205,7 @@ export function Avatar() {
 
 For static metadata files, such as robots.txt, favicon.ico, etc, you should use [special metadata files](https://nextjs.org/docs/app/api-reference/file-conventions/metadata) inside the app folder.
 
-## Links
+## More info
 
 - [Docs](https://nextjs.org/docs)
 - [Code elimination simulator](https://next-code-elimination.vercel.app/)
